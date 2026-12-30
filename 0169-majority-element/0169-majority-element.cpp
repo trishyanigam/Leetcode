@@ -3,15 +3,15 @@ public:
     int majorityElement(vector<int>& nums) {
         int n = nums.size();
         int el;
-        int cnt=0;
+        int cnt = 0;
         for(int i=0;i<n;i++)
         {
             if(cnt==0)
             {
-                el=nums[i];
+                el = nums[i];
                 cnt++;
             }
-            else if(nums[i]==el)
+            else if(el==nums[i])
             {
                 cnt++;
             }
@@ -21,18 +21,14 @@ public:
             }
         }
         int tar = n/2;
-        int cnt2=0;
+        int elCnt=0;
         for(int i=0;i<n;i++)
         {
             if(nums[i]==el)
             {
-                cnt2++;
+                elCnt++;
             }
         }
-        if(cnt2>tar)
-        {
-            return el;
-        }
-        return -1;
+        return elCnt>tar?el:-1;
     }
 };
