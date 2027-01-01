@@ -13,7 +13,7 @@ public:
             {
                 if(height[l]>lmax)
                 {
-                    lmax=height[l];
+                    lmax = height[l];
                 }
                 else
                 {
@@ -25,7 +25,7 @@ public:
             {
                 if(height[r]>rmax)
                 {
-                    rmax=height[r];
+                    rmax = height[r];
                 }
                 else
                 {
